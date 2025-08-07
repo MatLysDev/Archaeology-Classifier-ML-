@@ -1,10 +1,12 @@
 import torch
 import torchvision
-import cv2
+from interface import ui
 
 def importCheck():
     print("✅ Torch version:", torch.__version__)
     print("✅ Torchvision version:", torchvision.__version__)
-    print("✅ OpenCV version:", cv2.__version__)
+
 
 importCheck()
+if __name__ == "__main__":
+    ui.launch()
