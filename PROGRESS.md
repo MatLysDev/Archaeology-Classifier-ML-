@@ -30,16 +30,34 @@ Progressed on core processing code structure and implemented the user interface 
 - Implemented a model loader dictionary to map model names to loader functions.  
 - Added stub functions for `load_model` and `process_image`.  
 - Built the Gradio UI interface featuring:  
-- Model selection dropdown linked to supported models.  
-- Load Model button to initialize and transition UI.  
-- Image upload and preview components.  
-- Process and Clear buttons with placeholder actions.  
-- State management to track the current model.  
-- Smooth UI transitions between model selection and classification sections.
+ - Model selection dropdown linked to supported models.  
+ - Load Model button to initialize and transition UI.  
+ - Image upload and preview components.  
+ - Process and Clear buttons with placeholder actions.  
+ - State management to track the current model.  
+ - Smooth UI transitions between model selection and classification sections.
 
 **Next steps:**  
 - Start learning PyTorch basics to implement model loading and inference.  
 - Continue developing the app UI and integrate real image processing.  
 - Keep updating documentation to reflect progress and challenges.
+
+[7/8/2025]
+**Summary:** 
+Got the pretrained models working to recognize images.
+
+**What I accomplished:**  
+-Wrote code to load ResNet18 and ResNet50 models with ready-made weights.
+-Made sure images are changed into the right format so the models can understand them.
+-Made a function that uses the models to guess what’s in an image.
+-Made the code show the top guesses with how sure the model is.
+-Checked that loading a model, giving it an image, and getting a result all works.
+-Made the guessing faster by turning off training features since we only want to predict.
+-Connected the model code to the user interface so it’s easy to use.
+
+**Next steps:** 
+-Start getting and preparing my own images to train a model.
+-Possibly learn how to adjust pretrained models for my own data.
+-Write code to train and check how well my model works.
 
 

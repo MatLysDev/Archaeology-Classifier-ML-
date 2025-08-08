@@ -39,7 +39,6 @@ with gr.Blocks() as ui:
         gr.Markdown("<br>", elem_id="spacer3")
 
         image_input = gr.Image(type="numpy", label="Upload Image")
-        image_preview = gr.Image(label="Image Preview")
         results_output = gr.Textbox(label="Prediction")
 
         with gr.Row():
@@ -53,13 +52,6 @@ with gr.Blocks() as ui:
         outputs=[model_selector_section, classifier_section, model_state, model_name_display]
     )
 
-    # Show preview when user uploads image
-    image_input.change(
-        fn=lambda img: img,
-        inputs=image_input,
-        outputs=image_preview
-    )
-
     # Run prediction when "Process" is clicked
     process_button.click(
         fn=process_image,
@@ -69,8 +61,7 @@ with gr.Blocks() as ui:
 
     # Clear inputs and outputs
     clear_button.click(
-        fn=lambda: (None, "", None),
+        fn=lambda: (None, ""),
         inputs=None,
-        outputs=[image_input, results_output, image_preview]
+        outputs=[image_input, results_output]
     )
- 
