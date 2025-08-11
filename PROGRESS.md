@@ -61,3 +61,18 @@ Got the pretrained models working to recognize images.
 -Write code to train and check how well my model works.
 
 
+[8-10/8/2025]
+**Summary:** 
+Set up transfer learning to create multiple custom models.
+
+**What I accomplished:**  
+-Set up the loading pipeline, prediction pipeline, and model structure — a major rework of the entire project.
+-Integrated training functionality directly into the app.
+-Successfully trained a model on a dataset of ancient coins using transfer learning.
+-Improved the Gradio layout for smoother navigation between model selection, dataset handling, and training.
+-Added training parameter controls (batch size, epochs) to the UI.
+-Left placeholders for evaluation steps to be implemented later.
+
+**Next steps:** 
+-Adding evaluation after training.
+
