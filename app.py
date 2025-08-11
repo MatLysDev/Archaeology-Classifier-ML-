@@ -89,6 +89,11 @@ def make_prediction(image):
 
 # Launch UI
 def launch_ui():
+    # Ensure data directories exist before launching UI
+    os.makedirs(TRAIN_DIR, exist_ok=True)
+    os.makedirs(VAL_DIR, exist_ok=True)
+    os.makedirs(MODELS_DIR, exist_ok=True)
+
     with gr.Blocks() as interface:
         gr.Markdown("# Pottery Shard Identifier 1000")
 
