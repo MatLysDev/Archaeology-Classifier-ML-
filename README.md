@@ -5,7 +5,7 @@ This project is inspired by ongoing research and initiatives exploring the inter
 
 ## Project Status
 This project is experimental and evolving.
-This is an active learning project — its structure, code, and features have been rebuilt and improved multiple times as new skills and ideas were applied.<img width="1549" height="734" alt="Screenshot 2026-12-07 022100" src="https://github.com/user-
+This is an active learning project — its structure, code, and features have been rebuilt and improved multiple times as new skills and ideas were applied.
 
 
 ## Current Capabilities
@@ -34,14 +34,13 @@ This project is an experimental exploration into building an AI-based image clas
 1. Launch the app with python app.py.
 
 2. Select an existing model from the dropdown or create a new model.
-<img width="1594" height="499" alt="Screenshot 2026-12-07 022110" src="https://github.com/user-attachments/assets/f47989a8-263f-4ef5-a266-d867ceb5ce94" />
-
 
 2.b Optionally train the model on your own data by specifying data paths, batch size, and epochs.
-<img width="1520" height="549" alt="Screenshot 2026-12-07 022121" src="https://github.com/user-attachments/assets/478ac122-db93-465b-9fdb-a991dc4a167b" />
+<img width="1518" height="523" alt="Screenshot 2026-12-07 022121" src="https://github.com/user-attachments/assets/149d52ef-5f44-4ce7-bbaf-d91fe35de6d4" />
 
 3. Upload an image to receive classification results showing the top guesses with confidence percentages.
-<img width="1549" height="734" alt="Screenshot 2026-12-07 022100" src="https://github.com/user-attachments/assets/b8b1abf4-6f9a-4466-b31a-6e1bf58bc666" />
+<img width="1547" height="679" alt="coin-classifier" src="https://github.com/user-attachments/assets/f786dbe7-2db2-44df-8069-960b89d68312" />
+
 
 
 ## Installation / Setup
